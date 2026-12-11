@@ -39,7 +39,7 @@ export default function About({ c }: { c: ContentMap }) {
           {cards.map((card, i) => (
             <article
               key={card.title}
-              className="glass spotlight reveal rounded-[20px] p-8"
+              className="glass spotlight relative reveal rounded-[20px] p-8"
               style={{ ["--d" as string]: `${i * 90}ms` }}
             >
               <div className="flex items-center justify-between">

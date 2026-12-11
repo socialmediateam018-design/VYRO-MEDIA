@@ -447,7 +447,7 @@ function Overview({ go }: { go: (t: Tab) => void }) {
       <PageHeader title="Overview" desc="Everything on the website is editable from this dashboard. Changes go live immediately." />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {cards.map((c) => (
-          <button key={c.label} type="button" onClick={() => go(c.tab)} className="glass spotlight rounded-2xl p-6 text-left">
+          <button key={c.label} type="button" onClick={() => go(c.tab)} className="glass spotlight relative rounded-2xl p-6 text-left">
             <p className="text-xs uppercase tracking-wider text-muted">{c.label}</p>
             <p className="font-display mt-3 text-4xl font-bold text-white">{c.value ?? "–"}</p>
           </button>

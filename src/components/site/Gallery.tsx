@@ -35,7 +35,7 @@ export default function Gallery({ items }: { items: GalleryItem[] }) {
 
   if (!items.length) {
     return (
-      <div className="reveal glass shimmer mt-14 flex flex-col items-center gap-3 rounded-[24px] px-6 py-16 text-center">
+      <div className="reveal glass shimmer relative mt-14 flex flex-col items-center gap-3 rounded-[24px] px-6 py-16 text-center">
         <ImageIcon className="h-8 w-8 text-accent-soft" aria-hidden="true" />
         <p className="font-display text-2xl font-bold text-white">Fresh content dropping soon.</p>
         <p className="max-w-md text-muted">Photos, reels and behind-the-scenes moments from our work will appear here.</p>

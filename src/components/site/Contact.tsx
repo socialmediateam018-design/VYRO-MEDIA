@@ -116,7 +116,7 @@ export default function Contact({ c, services }: { c: ContentMap; services: stri
                 href={ch.href}
                 target={ch.external ? "_blank" : undefined}
                 rel={ch.external ? "noopener noreferrer" : undefined}
-                className="glass spotlight flex items-center gap-4 rounded-2xl px-5 py-4"
+                className="glass spotlight relative flex items-center gap-4 rounded-2xl px-5 py-4"
               >
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-accent/15 text-accent-soft">
                   <ch.icon className="h-5 w-5" />

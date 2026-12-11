@@ -27,7 +27,7 @@ export default function Services({ services, c }: { services: Service[]; c: Cont
               <article
                 key={s.id}
                 id={`service-${i + 1}`}
-                className="glass spotlight reveal flex flex-col rounded-[20px] p-7"
+                className="glass spotlight relative reveal flex flex-col rounded-[20px] p-7"
                 style={{ ["--d" as string]: `${(i % 3) * 80}ms` }}
               >
                 <div className="flex items-start justify-between">

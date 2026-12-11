@@ -55,8 +55,8 @@ export default function Pricing({ packages, c }: { packages: Package[]; c: Conte
               <h3 className="font-display mt-4 text-3xl font-bold text-white">{p.name}</h3>
               {p.tagline ? <p className="mt-2 text-muted">{p.tagline}</p> : null}
               <div className="mt-8 flex items-baseline gap-2">
-                <span className="font-display text-[54px] font-bold leading-none text-white md:text-[60px]">₹{formatINR(p.price)}</span>
-                <span className="font-mono text-sm text-muted">/ {p.period}</span>
+                <span className="font-display text-[46px] font-bold leading-none text-white xl:text-[56px]">₹{formatINR(p.price)}</span>
+                <span className="whitespace-nowrap font-mono text-sm text-muted">/ {p.period}</span>
               </div>
               {p.description ? <p className="mt-4 text-[15px] leading-relaxed text-body">{p.description}</p> : null}
 
@@ -101,7 +101,7 @@ export default function Pricing({ packages, c }: { packages: Package[]; c: Conte
         </div>
 
         {consult ? (
-          <article id="consultation" className="reveal glass spotlight mt-16 grid gap-10 rounded-[24px] p-8 md:p-12 lg:grid-cols-[1fr_1.1fr]">
+          <article id="consultation" className="reveal glass spotlight relative mt-16 grid gap-10 rounded-[24px] p-8 md:p-12 lg:grid-cols-[1fr_1.1fr]">
             <div>
               <p className="eyebrow">
                 <span className="text-accent-soft">[ + ]</span> — Strategy consultation
