@@ -25,7 +25,6 @@ export default async function OpengraphImage() {
           color: "white",
         }}
       >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={logoSrc} width={440} height={440} style={{ borderRadius: 9999 }} alt="" />
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 76, fontWeight: 800, letterSpacing: -3, lineHeight: 1.02 }}>WE BUILD BRANDS.</div>
