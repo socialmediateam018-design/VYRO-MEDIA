@@ -91,7 +91,7 @@ export default function Footer({ c, services }: { c: ContentMap; services: strin
       </Container>
 
       <div className="mt-20 select-none px-4 text-center" aria-hidden="true">
-        <p className="font-display whitespace-nowrap text-[17vw] font-bold leading-[0.8] text-transparent [-webkit-text-stroke:1px_rgba(167,139,250,0.35)]">
+        <p className="font-display whitespace-nowrap text-[12.5vw] font-bold leading-[0.85] text-transparent [-webkit-text-stroke:1px_rgba(167,139,250,0.35)]">
           VYRO MEDIA
         </p>
       </div>
