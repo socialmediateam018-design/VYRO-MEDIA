@@ -33,6 +33,8 @@ export default async function Home() {
     slogan: "Strategy. Creativity. Growth.",
     description: c.seo_description,
     url,
+    logo: `${url}/brand/vyro-logo.jpg`,
+    image: `${url}/brand/vyro-logo.jpg`,
     areaServed: "IN",
     ...(c.location ? { address: { "@type": "PostalAddress", addressLocality: c.location } } : {}),
     ...(c.contact_email ? { email: c.contact_email } : {}),

@@ -164,9 +164,8 @@ function Login() {
 
   return (
     <Centered>
-      <div className="mx-auto grid h-12 w-12 place-items-center rounded-xl bg-accent shadow-[0_0_30px_var(--accent-glow)]">
-        <svg viewBox="0 0 24 24" className="h-6 w-6 text-white" fill="none" stroke="currentColor" strokeWidth={2.6} strokeLinecap="round" strokeLinejoin="round"><path d="M4 5l8 14 8-14" /></svg>
-      </div>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/brand/vyro-logo.webp" alt="VYRO MEDIA" className="mx-auto h-24 w-24 rounded-full shadow-[0_0_40px_-5px_var(--accent-glow)]" />
       <h1 className="font-display mt-5 text-3xl font-bold text-white">VYRO Admin</h1>
       <p className="mt-1 text-sm text-muted">
         {mode === "signin" ? "Sign in to manage your website" : mode === "signup" ? "Create your admin account" : "Reset your password"}

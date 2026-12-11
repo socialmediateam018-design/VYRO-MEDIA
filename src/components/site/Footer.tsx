@@ -2,7 +2,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import type { ContentMap } from "@/lib/types";
 import { whatsappLink } from "@/lib/utils";
 import { InstagramIcon, WhatsAppIcon } from "../icons";
-import { Logo, NAV_LINKS } from "./brand";
+import { LogoBadge, NAV_LINKS } from "./brand";
 import { Container } from "./ui";
 
 function SocialIcon({ label }: { label: string }) {
@@ -25,7 +25,7 @@ export default function Footer({ c, services }: { c: ContentMap; services: strin
       <Container>
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div>
-            <Logo />
+            <LogoBadge size={140} className="shadow-[0_0_60px_-10px_var(--accent-glow)]" />
             <p className="font-display mt-6 text-2xl font-bold text-white">
               Strategy. Creativity. <span className="accent-word is-visible">Growth.</span>
             </p>

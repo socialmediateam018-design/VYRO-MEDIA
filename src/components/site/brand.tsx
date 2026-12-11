@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 export const NAV_LINKS = [
@@ -11,18 +12,35 @@ export const NAV_LINKS = [
   { href: "#contact", label: "Contact" },
 ];
 
-export function Logo({ className }: { className?: string }) {
+/** Monogram + wordmark, used in the navbar and admin. */
+export function Logo({ className, href = "#top" }: { className?: string; href?: string }) {
   return (
-    <a href="#top" className={cn("group flex items-center gap-2.5", className)} aria-label="VYRO MEDIA home">
-      <span className="relative grid h-9 w-9 place-items-center rounded-xl bg-accent shadow-[0_0_24px_var(--accent-glow)]">
-        <svg viewBox="0 0 24 24" className="h-5 w-5 text-white" fill="none" stroke="currentColor" strokeWidth={2.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-          <path d="M4 5l8 14 8-14" />
-        </svg>
-      </span>
-      <span className="font-display text-[19px] font-bold tracking-tight text-white">
-        VYRO<span className="ml-1 font-sans text-[11px] font-semibold tracking-[0.3em] text-muted">MEDIA</span>
+    <a href={href} className={cn("group flex items-center gap-3", className)} aria-label="VYRO MEDIA home">
+      <Image
+        src="/brand/vyro-monogram.webp"
+        alt=""
+        width={345}
+        height={235}
+        priority
+        className="h-7 w-auto drop-shadow-[0_0_12px_rgba(124,58,237,0.55)] transition-transform duration-500 ease-vyro group-hover:scale-105"
+      />
+      <span className="flex flex-col leading-none">
+        <span className="text-[15px] font-semibold tracking-[0.32em] text-white">VYRO MEDIA</span>
+        <span className="mt-1 hidden text-[8.5px] font-medium tracking-[0.28em] text-muted sm:block">STRATEGY. CREATIVITY. GROWTH.</span>
       </span>
     </a>
   );
 }
 
+/** Full circular badge logo. */
+export function LogoBadge({ size = 160, className }: { size?: number; className?: string }) {
+  return (
+    <Image
+      src="/brand/vyro-logo.webp"
+      alt="VYRO MEDIA — Strategy. Creativity. Growth."
+      width={size}
+      height={size}
+      className={cn("rounded-full", className)}
+    />
+  );
+}
